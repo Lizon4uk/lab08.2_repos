@@ -1,0 +1,10 @@
+﻿  pch.cpp
+  UnitTest_Lab_08.2.cpp
+C:\Users\lukal\source\repos\Lab_08.2\Lab_08.2\Lab_08.2.cpp(9,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest_Lab_08.2.cpp')
+  
+C:\Users\lukal\source\repos\Lab_08.2\Lab_08.2\Lab_08.2.cpp(12,26): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest_Lab_08.2.cpp')
+  
+     Creating library C:\Users\lukal\source\repos\Lab_08.2\x64\Debug\UnitTest_Lab_08.2.lib and object C:\Users\lukal\source\repos\Lab_08.2\x64\Debug\UnitTest_Lab_08.2.exp
+  UnitTest_Lab_08.2.vcxproj -> C:\Users\lukal\source\repos\Lab_08.2\x64\Debug\UnitTest_Lab_08.2.dll
